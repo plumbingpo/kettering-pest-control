@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ketteringpestcontrolco.com/sitemap.xml
